@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Project_Delta</string>
+    <string name="title_activity_main">MainActivity</string>
+    <string name="title_activity_item_screen">ItemScreen</string>
+    <string name="title_activity_registration_screen">Registration_Screen</string>
+    <string name="title_activity_dash_board_screen">DashBoard_Screen</string>
+    <string name="title_activity_post_items_screen">PostItemsScreen</string>
+    <string name="title_activity_history_screen">HistoryScreen</string>
+    <string name="title_activity_login_screen">Login_Screen</string>
+
+</resources>

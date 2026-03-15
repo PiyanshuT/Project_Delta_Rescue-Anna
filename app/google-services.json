@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "771857335059",
+    "project_id": "rescueanna-fecc5",
+    "storage_bucket": "rescueanna-fecc5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:771857335059:android:bcce8f25186dcce6d7d0e6",
+        "android_client_info": {
+          "package_name": "com.example.project_delta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaUuaPGtLre_yNypbFj3gqEfGvjBiQ4iI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
